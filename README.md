@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nishit Sonani  
+# 👋 Hi, I'm Nishit Somani  
 
 🎯 **Aspiring Data Scientist & AI/ML Engineer** | Passionate about turning data into impactful solutions  
 
