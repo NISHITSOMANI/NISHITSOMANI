@@ -85,6 +85,7 @@ Associate AI Engineer at **E2M Solutions**, where I own production Generative AI
 | Project | What it is | Stack |
 |---|---|---|
 | [**Vera Bot**](https://github.com/NISHITSOMANI/magicpin-vera-bot) | Deterministic, grounded WhatsApp message engine for merchant growth: decision engine, multi-LLM composer with fallback chain, hallucination guard, conversation state machine | FastAPI, Gemini, Groq, Docker |
+| [**MeetJot**](https://github.com/NISHITSOMANI/meetjot) | Privacy-first, fully local meeting intelligence: dual-stream audio capture, faster-whisper transcription, local LLM (Qwen2.5 via Ollama) extraction of tasks and decisions as schema-validated, transcript-grounded JSON, pushed to Jira and Calendar | faster-whisper, Ollama, Python, Electron |
 | [**EMMA-Lite**](https://github.com/NISHITSOMANI/Emma-Lite) | Voice-first AI receptionist for clinics: Whisper STT, RAG over a healthcare knowledge base, intent routing with an emergency override, conversational memory | Flask, Whisper, Gemini, LangChain, FAISS |
 | [**AI Research Copilot**](https://github.com/NISHITSOMANI/AI-Research-Copilot) | RAG assistant over 10K+ research documents with hybrid dense-sparse retrieval and near-duplicate chunk removal | LangChain, FAISS, sentence-transformers, Flask |
 
@@ -92,6 +93,7 @@ Associate AI Engineer at **E2M Solutions**, where I own production Generative AI
 | Project | What it is | Stack |
 |---|---|---|
 | [**ThyroScreen**](https://github.com/NISHITSOMANI/Thyroid-Cancer) | Explainable thyroid screening MLOps prototype: lab-PDF extraction, automated model selection, integrity-checked artifacts, served over an API | PyTorch, scikit-learn, FastAPI |
+| [**SakhiSafe**](https://github.com/NISHITSOMANI/sakhisafe) | Women-safety platform: one-tap SOS with GPS sharing, AI safety assistant, ML safe-route risk prediction (LSTM, 88% accuracy) and an intent-based chatbot (85% accuracy) | React, Django, MongoDB, LSTM |
 | [**CiviLens**](https://github.com/NISHITSOMANI/CiviLens) | Civic engagement and policy-analysis platform with sentiment analytics, complaint triage and an AI assistant | React, Django, MongoDB, BERT |
 | [**Stoxpert**](https://github.com/NISHITSOMANI/Stoxpert) | LSTM stock forecasting with OHLCV next-day prediction, RSI/SMA indicators and candlestick dashboards | TensorFlow, Flask, Plotly |
 | [**Crisis Pulse**](https://github.com/NISHITSOMANI/Crisis-Pulse) | Disaster prediction and response platform with ML risk models, real-time alerts and LLM safety advice | React, Node.js, Python ML |
